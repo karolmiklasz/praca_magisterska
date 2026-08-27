@@ -36,11 +36,11 @@ analitycznymi.
    Wywołanie: identyczne jak Krok 1 - ten sam słownik LW jest reużywany.
 
 3. KROK 3 - DŹWIGAR (gdyby był 2-przęsłowy, z filarem pośrednim)
-   W aktualnej magisterce dźwigar jest 1-przęsłowy - patrz linie_wplywu_1p.py.
+   Dźwigar jest 1-przęsłowy - patrz linie_wplywu_1p.py.
    Ale gdyby pojawiła się potrzeba 2-przęsłowego dźwigara z filarem,
    ten moduł też by go obsłużył (z L = L_mostu/2).
 
-Dla wygody semantycznej można używać aliasu:
+Dla wygody można używać aliasu:
     linie_wplywu_belka_2p(E, I, L_przesla, n_punktow=200)
 który jest identyczny z oblicz_linie_wplywu() - tylko nazwa lepiej oddaje
 intencję (belka 2-przęsłowa).
